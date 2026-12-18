@@ -27,7 +27,49 @@ Create a `Book` model with the following fields:
 6. Implement the Delete operation to remove a book record.
 7. Configure URL routing and create the required HTML templates.
 8. Test all CRUD operations in the browser.
+   
+**Code:**
+```html
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Whispers of Yesterday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="book">
+        <p class="top">A STORY OF LOVE & MEMORIES</p>
+
+        <div class="moon">☾</div>
+
+        <h1>Whispers<br>of Yesterday</h1>
+
+        <p class="subtitle">
+            Some memories never fade.
+        </p>
+
+        <div class="flowers">✿ ❀ ✿</div>
+
+        <p class="author">A NOVEL BY ASVITHA R</p>
+    </div>
+
+    <button onclick="changeBook()">
+        Turn a New Page ✨
+    </button>
+
+    <p id="message">Every book holds a little magic.</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+```
+
 
 **Expected Result:**
+<img width="1920" height="1080" alt="Screenshot (16)" src="https://github.com/user-attachments/assets/ee9aa2e5-228f-402d-a3d6-cd14b418bc70" />
 
 A working Django MVT application that performs Create, Read, Update, and Delete operations on book records using Django ORM.
